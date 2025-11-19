@@ -1,0 +1,13 @@
+.add-product-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px 60px;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .add-product-page {
+    padding: 20px;
+  }
+}
